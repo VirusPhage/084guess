@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <title>巴士猜人格</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+SC:wght@400;500;700&family=ZCOOL+KuaiLe&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/084guess/style.css" />
+</head>
+<body>
+  <header class="topbar">
+    <p class="brand">巴士猜人格</p>
+    <button id="refresh-btn" type="button" class="btn">刷新</button>
+  </header>
+
+  <section class="seed-bar">
+    <div class="seed-current">
+      <span class="seed-label">种子码</span>
+      <code id="seed-display" class="seed-code" title="点击复制">----</code>
+    </div>
+    <form id="seed-form" class="seed-form">
+      <input
+        id="seed-input"
+        type="text"
+        inputmode="text"
+        autocomplete="off"
+        autocapitalize="characters"
+        spellcheck="false"
+        placeholder="输入对方种子码"
+        maxlength="12"
+      />
+      <button type="submit" class="btn">同步</button>
+    </form>
+  </section>
+
+  <main class="game">
+    <section class="board-wrap">
+      <div id="grid" class="grid" aria-label="头像阵列"></div>
+    </section>
+
+    <section class="target-wrap">
+      <p class="target-label">目标</p>
+      <div id="target" class="target"></div>
+    </section>
+  </main>
+
+  <script src="/084guess/app.js"></script>
+</body>
+</html>

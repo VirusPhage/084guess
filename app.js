@@ -1,0 +1,323 @@
+const IMAGE_POOL = {
+  "1": [
+    "1/105px-头像-李箱-10103.webp",
+    "1/105px-头像-李箱-10104.webp",
+    "1/105px-头像-李箱-10106.webp",
+    "1/105px-头像-李箱-10109.webp",
+    "1/105px-头像-李箱-10110.webp",
+    "1/105px-头像-李箱-10112.webp",
+    "1/105px-头像-李箱-10113.webp",
+    "1/105px-头像-李箱-10114.webp",
+    "1/105px-头像-李箱-10115.webp",
+    "1/105px-头像-李箱-10116.webp"
+  ],
+  "2": [
+    "2/105px-头像-浮士德-10204.webp",
+    "2/105px-头像-浮士德-10206.webp",
+    "2/105px-头像-浮士德-10207.webp",
+    "2/105px-头像-浮士德-10208.webp",
+    "2/105px-头像-浮士德-10210.webp",
+    "2/105px-头像-浮士德-10211.webp",
+    "2/105px-头像-浮士德-10212.webp",
+    "2/105px-头像-浮士德-10213.webp",
+    "2/105px-头像-浮士德-10214.webp",
+    "2/105px-头像-浮士德-10215.webp",
+    "2/105px-头像-浮士德-10216.webp"
+  ],
+  "3": [
+    "3/105px-头像-堂吉诃德-10302.webp",
+    "3/105px-头像-堂吉诃德-10305.webp",
+    "3/105px-头像-堂吉诃德-10306.webp",
+    "3/105px-头像-堂吉诃德-10309.webp",
+    "3/105px-头像-堂吉诃德-10310.webp",
+    "3/105px-头像-堂吉诃德-10311.webp",
+    "3/105px-头像-堂吉诃德-10312.webp",
+    "3/105px-头像-堂吉诃德-10313.webp",
+    "3/105px-头像-堂吉诃德-10314.webp"
+  ],
+  "4": [
+    "4/105px-头像-良秀-10403.webp",
+    "4/105px-头像-良秀-10404.webp",
+    "4/105px-头像-良秀-10405.webp",
+    "4/105px-头像-良秀-10408.webp",
+    "4/105px-头像-良秀-10410.webp",
+    "4/105px-头像-良秀-10411.webp",
+    "4/105px-头像-良秀-10412.webp",
+    "4/105px-头像-良秀-10413.webp",
+    "4/105px-头像-良秀-10414.webp",
+    "4/105px-头像-良秀-10415.webp"
+  ],
+  "5": [
+    "5/105px-头像-默尔索-10503.webp",
+    "5/105px-头像-默尔索-10504.webp",
+    "5/105px-头像-默尔索-10506.webp",
+    "5/105px-头像-默尔索-10508.webp",
+    "5/105px-头像-默尔索-10510.webp",
+    "5/105px-头像-默尔索-10511.webp",
+    "5/105px-头像-默尔索-10512.webp",
+    "5/105px-头像-默尔索-10513.webp",
+    "5/105px-头像-默尔索-10514.webp",
+    "5/105px-头像-默尔索-10515.webp"
+  ],
+  "6": [
+    "6/105px-头像-鸿璐-10603.webp",
+    "6/105px-头像-鸿璐-10605.webp",
+    "6/105px-头像-鸿璐-10608.webp",
+    "6/105px-头像-鸿璐-10609.webp",
+    "6/105px-头像-鸿璐-10611.webp",
+    "6/105px-头像-鸿璐-10612.webp",
+    "6/105px-头像-鸿璐-10613.webp",
+    "6/105px-头像-鸿璐-10614.webp",
+    "6/105px-头像-鸿璐-10615.webp"
+  ],
+  "7": [
+    "7/105px-头像-希斯克利夫-10703.webp",
+    "7/105px-头像-希斯克利夫-10705.webp",
+    "7/105px-头像-希斯克利夫-10707.webp",
+    "7/105px-头像-希斯克利夫-10708.webp",
+    "7/105px-头像-希斯克利夫-10710.webp",
+    "7/105px-头像-希斯克利夫-10711.webp",
+    "7/105px-头像-希斯克利夫-10712.webp",
+    "7/105px-头像-希斯克利夫-10713.webp",
+    "7/105px-头像-希斯克利夫-10714.webp",
+    "7/105px-头像-希斯克利夫-10715.webp",
+    "7/105px-头像-希斯克利夫-10716.webp"
+  ],
+  "8": [
+    "8/105px-头像-以实玛利-10802.webp",
+    "8/105px-头像-以实玛利-10806.webp",
+    "8/105px-头像-以实玛利-10807.webp",
+    "8/105px-头像-以实玛利-10808.webp",
+    "8/105px-头像-以实玛利-10810.webp",
+    "8/105px-头像-以实玛利-10811.webp",
+    "8/105px-头像-以实玛利-10812.webp",
+    "8/105px-头像-以实玛利-10813.webp",
+    "8/105px-头像-以实玛利-10814.webp",
+    "8/105px-头像-以实玛利-10815.webp"
+  ],
+  "9": [
+    "9/105px-头像-罗佳-10902.webp",
+    "9/105px-头像-罗佳-10905.webp",
+    "9/105px-头像-罗佳-10907.webp",
+    "9/105px-头像-罗佳-10908.webp",
+    "9/105px-头像-罗佳-10910.webp",
+    "9/105px-头像-罗佳-10911.webp",
+    "9/105px-头像-罗佳-10912.webp",
+    "9/105px-头像-罗佳-10913.webp",
+    "9/105px-头像-罗佳-10914.webp",
+    "9/105px-头像-罗佳-10915.webp",
+    "9/105px-头像-罗佳-10916.webp"
+  ],
+  "11": [
+    "11/105px-头像-辛克莱-11002.webp",
+    "11/105px-头像-辛克莱-11005.webp",
+    "11/105px-头像-辛克莱-11008.webp",
+    "11/105px-头像-辛克莱-11009.webp",
+    "11/105px-头像-辛克莱-11011.webp",
+    "11/105px-头像-辛克莱-11012.webp",
+    "11/105px-头像-辛克莱-11013.webp",
+    "11/105px-头像-辛克莱-11014.webp",
+    "11/105px-头像-辛克莱-11015.webp"
+  ],
+  "12": [
+    "12/105px-头像-奥提斯-11104.webp",
+    "12/105px-头像-奥提斯-11105.webp",
+    "12/105px-头像-奥提斯-11107.webp",
+    "12/105px-头像-奥提斯-11108.webp",
+    "12/105px-头像-奥提斯-11110.webp",
+    "12/105px-头像-奥提斯-11111.webp",
+    "12/105px-头像-奥提斯-11112.webp",
+    "12/105px-头像-奥提斯-11113.webp",
+    "12/105px-头像-奥提斯-11114.webp",
+    "12/105px-头像-奥提斯-11115.webp"
+  ],
+  "13": [
+    "13/105px-头像-格里高尔-11203.webp",
+    "13/105px-头像-格里高尔-11206.webp",
+    "13/105px-头像-格里高尔-11207.webp",
+    "13/105px-头像-格里高尔-11209.webp",
+    "13/105px-头像-格里高尔-11210.webp",
+    "13/105px-头像-格里高尔-11211.webp",
+    "13/105px-头像-格里高尔-11212.webp",
+    "13/105px-头像-格里高尔-11213.webp",
+    "13/105px-头像-格里高尔-11214.webp",
+    "13/105px-头像-格里高尔-11215.webp",
+    "13/105px-头像-格里高尔-11216.webp"
+  ]
+};
+
+const TOTAL_DRAW = 40;
+const FOLDERS = Object.keys(IMAGE_POOL).sort((a, b) => Number(a) - Number(b));
+
+const gridEl = document.getElementById("grid");
+const targetEl = document.getElementById("target");
+const refreshBtn = document.getElementById("refresh-btn");
+const seedDisplay = document.getElementById("seed-display");
+const seedForm = document.getElementById("seed-form");
+const seedInput = document.getElementById("seed-input");
+
+let board = [];
+let targetSrc = "";
+let currentSeed = "";
+
+/** 可复现的伪随机：同一 seed 产出相同序列 */
+function mulberry32(seed) {
+  let state = seed >>> 0;
+  return function rand() {
+    state += 0x6d2b79f5;
+    let t = state;
+    t = Math.imul(t ^ (t >>> 15), t | 1);
+    t ^= t + Math.imul(t ^ (t >>> 7), t | 61);
+    return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
+  };
+}
+
+function shuffleWith(arr, rand) {
+  const list = [...arr];
+  for (let i = list.length - 1; i > 0; i -= 1) {
+    const j = Math.floor(rand() * (i + 1));
+    [list[i], list[j]] = [list[j], list[i]];
+  }
+  return list;
+}
+
+function sampleWith(arr, count, rand) {
+  return shuffleWith(arr, rand).slice(0, count);
+}
+
+function hashSeedCode(code) {
+  const normalized = code.trim().toUpperCase();
+  let h = 2166136261;
+  for (let i = 0; i < normalized.length; i += 1) {
+    h ^= normalized.charCodeAt(i);
+    h = Math.imul(h, 16777619);
+  }
+  return h >>> 0;
+}
+
+function makeSeedCode() {
+  const n = (Math.random() * 0x100000000) >>> 0;
+  return n.toString(36).toUpperCase().padStart(6, "0").slice(-7);
+}
+
+function normalizeSeedInput(raw) {
+  return String(raw || "")
+    .trim()
+    .toUpperCase()
+    .replace(/[^0-9A-Z]/g, "");
+}
+
+/** 从各文件夹尽量均匀抽取 40 张（由种子决定） */
+function drawForty(seedCode) {
+  const rand = mulberry32(hashSeedCode(seedCode));
+  const numClasses = FOLDERS.length;
+  const base = Math.floor(TOTAL_DRAW / numClasses);
+  const remainder = TOTAL_DRAW % numClasses;
+  const extraFolders = new Set(sampleWith(FOLDERS, remainder, rand));
+
+  const picked = [];
+  for (const folder of FOLDERS) {
+    const need = base + (extraFolders.has(folder) ? 1 : 0);
+    const pool = IMAGE_POOL[folder];
+    const take = Math.min(need, pool.length);
+    picked.push(...sampleWith(pool, take, rand));
+  }
+
+  if (picked.length < TOTAL_DRAW) {
+    const used = new Set(picked);
+    const rest = [];
+    for (const folder of FOLDERS) {
+      for (const src of IMAGE_POOL[folder]) {
+        if (!used.has(src)) rest.push(src);
+      }
+    }
+    picked.push(...sampleWith(rest, TOTAL_DRAW - picked.length, rand));
+  }
+
+  return shuffleWith(picked, rand).slice(0, TOTAL_DRAW);
+}
+
+function renderBoard() {
+  gridEl.innerHTML = "";
+  board.forEach((src, index) => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "cell";
+    btn.dataset.index = String(index);
+    btn.setAttribute("aria-label", `头像 ${index + 1}`);
+
+    const img = document.createElement("img");
+    img.src = src;
+    img.alt = "";
+    img.loading = "lazy";
+    img.draggable = false;
+    btn.appendChild(img);
+
+    btn.addEventListener("click", () => {
+      btn.classList.toggle("extinguished");
+    });
+    gridEl.appendChild(btn);
+  });
+}
+
+function renderTarget() {
+  targetEl.innerHTML = "";
+  const img = document.createElement("img");
+  img.src = targetSrc;
+  img.alt = "目标头像";
+  img.draggable = false;
+  targetEl.appendChild(img);
+}
+
+function updateSeedDisplay() {
+  seedDisplay.textContent = currentSeed;
+}
+
+/** 目标只从当前种子池里抽，A/B 各自随机，可不相同 */
+function pickTargetFromPool(pool) {
+  if (!pool.length) {
+    throw new Error("种子池为空，无法选取目标");
+  }
+  const index = Math.floor(Math.random() * pool.length);
+  return pool[index];
+}
+
+/** 用指定种子刷新阵列池；目标从该池内本地随机，不同步 */
+function startRound(seedCode) {
+  currentSeed = normalizeSeedInput(seedCode) || makeSeedCode();
+  board = drawForty(currentSeed);
+  targetSrc = pickTargetFromPool(board);
+  updateSeedDisplay();
+  renderBoard();
+  renderTarget();
+}
+
+refreshBtn.addEventListener("click", () => {
+  startRound(makeSeedCode());
+});
+
+seedForm.addEventListener("submit", (event) => {
+  event.preventDefault();
+  const code = normalizeSeedInput(seedInput.value);
+  if (!code) {
+    seedInput.focus();
+    return;
+  }
+  startRound(code);
+  seedInput.value = "";
+});
+
+seedDisplay.addEventListener("click", async () => {
+  try {
+    await navigator.clipboard.writeText(currentSeed);
+    seedDisplay.title = "已复制";
+    setTimeout(() => {
+      seedDisplay.title = "点击复制";
+    }, 1200);
+  } catch {
+    // 部分环境无剪贴板权限时忽略
+  }
+});
+
+startRound(makeSeedCode());
+
