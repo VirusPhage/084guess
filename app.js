@@ -239,11 +239,6 @@ function renderFolderFilter() {
     img.draggable = false;
     btn.appendChild(img);
 
-    const num = document.createElement("span");
-    num.className = "filter-num";
-    num.textContent = folder;
-    btn.appendChild(num);
-
     btn.addEventListener("click", () => {
       if (excludedFolders.has(folder)) {
         excludedFolders.delete(folder);
