@@ -60,6 +60,13 @@ body {
   letter-spacing: 0.06em;
 }
 
+.topbar-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  flex-shrink: 0;
+}
+
 .btn {
   appearance: none;
   border: 1px solid var(--line);
@@ -84,6 +91,12 @@ body {
   background: var(--accent);
   border-color: transparent;
   color: #fff8f0;
+}
+
+.btn.active {
+  background: rgba(196, 92, 38, 0.22);
+  border-color: rgba(196, 92, 38, 0.75);
+  color: #ffd8b8;
 }
 
 .seed-bar {

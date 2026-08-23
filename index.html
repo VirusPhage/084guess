@@ -13,7 +13,10 @@
 <body>
   <header class="topbar">
     <p class="brand">巴士猜人格</p>
-    <button id="refresh-btn" type="button" class="btn">刷新</button>
+    <div class="topbar-actions">
+      <button id="keep-three-btn" type="button" class="btn" aria-pressed="false">保留3灯</button>
+      <button id="refresh-btn" type="button" class="btn">刷新</button>
+    </div>
   </header>
 
   <section class="seed-bar">
@@ -38,8 +41,8 @@
 
   <main class="game">
     <section class="filter-wrap">
-      <p class="filter-hint">点击筛选角色，刷新后对应角色不会进入种子池</p>
-      <div id="folder-filter" class="folder-filter" aria-label="角色筛选"></div>
+      <p class="filter-hint">点击筛选，刷新后对应角色不会进入种子池</p>
+      <div id="folder-filter" class="folder-filter" aria-label="人格筛选"></div>
     </section>
 
     <section class="board-wrap">
