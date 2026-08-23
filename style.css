@@ -170,6 +170,92 @@ body {
   gap: 20px;
 }
 
+.filter-wrap {
+  display: grid;
+  gap: 10px;
+  animation: rise-in 0.4s ease both;
+}
+
+.filter-hint {
+  margin: 0;
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+  text-align: center;
+}
+
+.folder-filter {
+  display: grid;
+  grid-template-columns: repeat(6, minmax(0, 1fr));
+  gap: clamp(6px, 1.5vw, 10px);
+}
+
+.filter-btn {
+  position: relative;
+  aspect-ratio: 1;
+  padding: 0;
+  border: 2px solid var(--line);
+  border-radius: clamp(8px, 2vw, 12px);
+  background: var(--bg-mid);
+  overflow: hidden;
+  cursor: pointer;
+  transition: transform 0.15s ease, border-color 0.2s ease, opacity 0.2s ease, filter 0.2s ease;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+.filter-btn img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  pointer-events: none;
+}
+
+.filter-btn .filter-num {
+  position: absolute;
+  right: 4px;
+  bottom: 3px;
+  padding: 1px 5px;
+  border-radius: 6px;
+  background: rgba(0, 0, 0, 0.55);
+  color: var(--ink);
+  font-size: 0.65rem;
+  line-height: 1.2;
+  pointer-events: none;
+}
+
+@media (hover: hover) {
+  .filter-btn:hover {
+    transform: translateY(-1px);
+    border-color: rgba(196, 92, 38, 0.55);
+  }
+}
+
+.filter-btn:active {
+  transform: scale(0.96);
+}
+
+.filter-btn.excluded {
+  opacity: 0.45;
+  filter: grayscale(0.85);
+  border-color: rgba(196, 92, 38, 0.75);
+  box-shadow: inset 0 0 0 2px rgba(196, 92, 38, 0.35);
+}
+
+.filter-btn.excluded::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    135deg,
+    transparent 44%,
+    rgba(196, 92, 38, 0.85) 46%,
+    rgba(196, 92, 38, 0.85) 54%,
+    transparent 56%
+  );
+  pointer-events: none;
+}
+
 .board-wrap {
   animation: rise-in 0.45s ease both;
 }
@@ -288,6 +374,22 @@ body {
   .game {
     gap: 16px;
     padding-top: 12px;
+  }
+
+  .folder-filter {
+    gap: 5px;
+  }
+
+  .filter-btn {
+    border-radius: 8px;
+    border-width: 1px;
+  }
+
+  .filter-btn .filter-num {
+    font-size: 0.58rem;
+    right: 2px;
+    bottom: 2px;
+    padding: 0 4px;
   }
 
   .grid {
