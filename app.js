@@ -252,17 +252,74 @@ function renderFolderFilter() {
     btn.addEventListener("click", () => {
       if (excludedFolders.has(folder)) {
         excludedFolders.delete(folder);
-        btn.classList.remove("excluded");
-        btn.setAttribute("aria-pressed", "false");
       } else {
         excludedFolders.add(folder);
-        btn.classList.add("excluded");
-        btn.setAttribute("aria-pressed", "true");
       }
+      syncFilterUI();
+      updateSeedDisplay();
     });
 
     folderFilterEl.appendChild(btn);
   });
+}
+
+function buildSyncCode(seed) {
+  let mask = 0;
+  FOLDER_ORDER.forEach((folder, index) => {
+    if (excludedFolders.has(folder)) {
+      mask |= 1 << index;
+    }
+  });
+  const maskPart = mask.toString(16).toUpperCase().padStart(3, "0");
+  const threePart = keepThreeLights ? "1" : "0";
+  return `${seed}-${maskPart}${threePart}`;
+}
+
+function parseSyncCode(raw) {
+  const input = String(raw || "").trim().toUpperCase().replace(/\s/g, "");
+  const full = input.match(/^([0-9A-Z]{4,7})-?([0-9A-F]{3})([01])$/);
+  if (full) {
+    return {
+      seed: full[1],
+      excludedMask: parseInt(full[2], 16),
+      keepThreeLights: full[3] === "1",
+      hasSyncState: true,
+    };
+  }
+
+  const seed = input.replace(/[^0-9A-Z]/g, "").slice(0, 7);
+  return {
+    seed,
+    excludedMask: null,
+    keepThreeLights: null,
+    hasSyncState: false,
+  };
+}
+
+function applySyncedSettings(excludedMask, threeLights) {
+  if (excludedMask !== null) {
+    excludedFolders.clear();
+    FOLDER_ORDER.forEach((folder, index) => {
+      if (excludedMask & (1 << index)) {
+        excludedFolders.add(folder);
+      }
+    });
+  }
+  if (threeLights !== null) {
+    keepThreeLights = threeLights;
+  }
+  syncFilterUI();
+}
+
+function syncFilterUI() {
+  folderFilterEl.querySelectorAll(".filter-btn").forEach((btn) => {
+    const folder = btn.dataset.folder;
+    const excluded = excludedFolders.has(folder);
+    btn.classList.toggle("excluded", excluded);
+    btn.setAttribute("aria-pressed", excluded ? "true" : "false");
+  });
+  keepThreeBtn.classList.toggle("active", keepThreeLights);
+  keepThreeBtn.setAttribute("aria-pressed", keepThreeLights ? "true" : "false");
 }
 
 /** 可复现的伪随机：同一 seed 产出相同序列 */
@@ -303,13 +360,6 @@ function hashSeedCode(code) {
 function makeSeedCode() {
   const n = (Math.random() * 0x100000000) >>> 0;
   return n.toString(36).toUpperCase().padStart(6, "0").slice(-7);
-}
-
-function normalizeSeedInput(raw) {
-  return String(raw || "")
-    .trim()
-    .toUpperCase()
-    .replace(/[^0-9A-Z]/g, "");
 }
 
 /** 从启用文件夹尽量均匀抽取（由种子决定），已筛选文件夹不参与 */
@@ -388,7 +438,7 @@ function renderTarget() {
 }
 
 function updateSeedDisplay() {
-  seedDisplay.textContent = currentSeed;
+  seedDisplay.textContent = buildSyncCode(currentSeed);
 }
 
 /** 目标只从当前种子池里抽，A/B 各自随机，可不相同 */
@@ -401,14 +451,19 @@ function pickTargetFromPool(pool) {
 }
 
 /** 用指定种子刷新阵列池；目标从该池内本地随机，不同步 */
-function startRound(seedCode) {
+function startRound(input, { syncState = false } = {}) {
+  const parsed = parseSyncCode(input);
+  if (syncState && parsed.hasSyncState) {
+    applySyncedSettings(parsed.excludedMask, parsed.keepThreeLights);
+  }
+
   const activeFolders = getActiveFolders();
   if (activeFolders.length === 0) {
     window.alert("请至少保留一个角色未被筛选");
     return;
   }
 
-  currentSeed = normalizeSeedInput(seedCode) || makeSeedCode();
+  currentSeed = parsed.seed || makeSeedCode();
   board = drawForty(currentSeed);
   if (!board.length) {
     window.alert("当前筛选条件下没有可用人格");
@@ -427,24 +482,24 @@ refreshBtn.addEventListener("click", () => {
 
 keepThreeBtn.addEventListener("click", () => {
   keepThreeLights = !keepThreeLights;
-  keepThreeBtn.classList.toggle("active", keepThreeLights);
-  keepThreeBtn.setAttribute("aria-pressed", keepThreeLights ? "true" : "false");
+  syncFilterUI();
+  updateSeedDisplay();
 });
 
 seedForm.addEventListener("submit", (event) => {
   event.preventDefault();
-  const code = normalizeSeedInput(seedInput.value);
-  if (!code) {
+  const parsed = parseSyncCode(seedInput.value);
+  if (!parsed.seed) {
     seedInput.focus();
     return;
   }
-  startRound(code);
+  startRound(seedInput.value, { syncState: true });
   seedInput.value = "";
 });
 
 seedDisplay.addEventListener("click", async () => {
   try {
-    await navigator.clipboard.writeText(currentSeed);
+    await navigator.clipboard.writeText(buildSyncCode(currentSeed));
     seedDisplay.title = "已复制";
     setTimeout(() => {
       seedDisplay.title = "点击复制";
