@@ -399,14 +399,14 @@ function pickTargetFromPool(pool) {
 function startRound(seedCode) {
   const activeFolders = getActiveFolders();
   if (activeFolders.length === 0) {
-    window.alert("请至少保留一个人格未被筛选");
+    window.alert("请至少保留一个角色未被筛选");
     return;
   }
 
   currentSeed = normalizeSeedInput(seedCode) || makeSeedCode();
   board = drawForty(currentSeed);
   if (!board.length) {
-    window.alert("当前筛选条件下没有可用图片");
+    window.alert("当前筛选条件下没有可用人格");
     return;
   }
 
