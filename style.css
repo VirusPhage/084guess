@@ -172,29 +172,34 @@ body {
 
 .filter-wrap {
   display: grid;
-  gap: 10px;
+  gap: 6px;
   animation: rise-in 0.4s ease both;
+  justify-items: center;
 }
 
 .filter-hint {
   margin: 0;
-  font-size: 0.82rem;
+  font-size: 0.72rem;
   color: var(--ink-muted);
   text-align: center;
 }
 
 .folder-filter {
   display: grid;
-  grid-template-columns: repeat(6, minmax(0, 1fr));
-  gap: clamp(6px, 1.5vw, 10px);
+  grid-template-columns: repeat(6, auto);
+  justify-content: center;
+  gap: 6px 8px;
+  width: fit-content;
+  max-width: 100%;
 }
 
 .filter-btn {
   position: relative;
-  aspect-ratio: 1;
+  width: 46px;
+  height: 46px;
   padding: 0;
   border: 2px solid var(--line);
-  border-radius: clamp(8px, 2vw, 12px);
+  border-radius: 50%;
   background: var(--bg-mid);
   overflow: hidden;
   cursor: pointer;
@@ -208,19 +213,6 @@ body {
   height: 100%;
   object-fit: cover;
   display: block;
-  pointer-events: none;
-}
-
-.filter-btn .filter-num {
-  position: absolute;
-  right: 4px;
-  bottom: 3px;
-  padding: 1px 5px;
-  border-radius: 6px;
-  background: rgba(0, 0, 0, 0.55);
-  color: var(--ink);
-  font-size: 0.65rem;
-  line-height: 1.2;
   pointer-events: none;
 }
 
@@ -377,19 +369,13 @@ body {
   }
 
   .folder-filter {
-    gap: 5px;
+    gap: 4px 6px;
   }
 
   .filter-btn {
-    border-radius: 8px;
-    border-width: 1px;
-  }
-
-  .filter-btn .filter-num {
-    font-size: 0.58rem;
-    right: 2px;
-    bottom: 2px;
-    padding: 0 4px;
+    width: 40px;
+    height: 40px;
+    border-width: 1.5px;
   }
 
   .grid {
