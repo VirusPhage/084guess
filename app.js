@@ -1,10 +1,15 @@
 const IMAGE_POOL = {
   "1": [
+    "1/105px-头像-李箱-10102.webp",
     "1/105px-头像-李箱-10103.webp",
     "1/105px-头像-李箱-10104.webp",
+    "1/105px-头像-李箱-10105.webp",
     "1/105px-头像-李箱-10106.webp",
+    "1/105px-头像-李箱-10107.webp",
+    "1/105px-头像-李箱-10108.webp",
     "1/105px-头像-李箱-10109.webp",
     "1/105px-头像-李箱-10110.webp",
+    "1/105px-头像-李箱-10111.webp",
     "1/105px-头像-李箱-10112.webp",
     "1/105px-头像-李箱-10113.webp",
     "1/105px-头像-李箱-10114.webp",
@@ -12,10 +17,14 @@ const IMAGE_POOL = {
     "1/105px-头像-李箱-10116.webp"
   ],
   "2": [
+    "2/105px-头像-浮士德-10202.webp",
+    "2/105px-头像-浮士德-10203.webp",
     "2/105px-头像-浮士德-10204.webp",
+    "2/105px-头像-浮士德-10205.webp",
     "2/105px-头像-浮士德-10206.webp",
     "2/105px-头像-浮士德-10207.webp",
     "2/105px-头像-浮士德-10208.webp",
+    "2/105px-头像-浮士德-10209.webp",
     "2/105px-头像-浮士德-10210.webp",
     "2/105px-头像-浮士德-10211.webp",
     "2/105px-头像-浮士德-10212.webp",
@@ -26,8 +35,12 @@ const IMAGE_POOL = {
   ],
   "3": [
     "3/105px-头像-堂吉诃德-10302.webp",
+    "3/105px-头像-堂吉诃德-10303.webp",
+    "3/105px-头像-堂吉诃德-10304.webp",
     "3/105px-头像-堂吉诃德-10305.webp",
     "3/105px-头像-堂吉诃德-10306.webp",
+    "3/105px-头像-堂吉诃德-10307.webp",
+    "3/105px-头像-堂吉诃德-10308.webp",
     "3/105px-头像-堂吉诃德-10309.webp",
     "3/105px-头像-堂吉诃德-10310.webp",
     "3/105px-头像-堂吉诃德-10311.webp",
@@ -36,10 +49,14 @@ const IMAGE_POOL = {
     "3/105px-头像-堂吉诃德-10314.webp"
   ],
   "4": [
+    "4/105px-头像-良秀-10402.webp",
     "4/105px-头像-良秀-10403.webp",
     "4/105px-头像-良秀-10404.webp",
     "4/105px-头像-良秀-10405.webp",
+    "4/105px-头像-良秀-10406.webp",
+    "4/105px-头像-良秀-10407.webp",
     "4/105px-头像-良秀-10408.webp",
+    "4/105px-头像-良秀-10409.webp",
     "4/105px-头像-良秀-10410.webp",
     "4/105px-头像-良秀-10411.webp",
     "4/105px-头像-良秀-10412.webp",
@@ -48,10 +65,14 @@ const IMAGE_POOL = {
     "4/105px-头像-良秀-10415.webp"
   ],
   "5": [
+    "5/105px-头像-默尔索-10502.webp",
     "5/105px-头像-默尔索-10503.webp",
     "5/105px-头像-默尔索-10504.webp",
+    "5/105px-头像-默尔索-10505.webp",
     "5/105px-头像-默尔索-10506.webp",
+    "5/105px-头像-默尔索-10507.webp",
     "5/105px-头像-默尔索-10508.webp",
+    "5/105px-头像-默尔索-10509.webp",
     "5/105px-头像-默尔索-10510.webp",
     "5/105px-头像-默尔索-10511.webp",
     "5/105px-头像-默尔索-10512.webp",
@@ -60,21 +81,31 @@ const IMAGE_POOL = {
     "5/105px-头像-默尔索-10515.webp"
   ],
   "6": [
+    "6/105px-头像-鸿璐-10602.webp",
     "6/105px-头像-鸿璐-10603.webp",
+    "6/105px-头像-鸿璐-10604.webp",
     "6/105px-头像-鸿璐-10605.webp",
+    "6/105px-头像-鸿璐-10606.webp",
+    "6/105px-头像-鸿璐-10607.webp",
     "6/105px-头像-鸿璐-10608.webp",
     "6/105px-头像-鸿璐-10609.webp",
+    "6/105px-头像-鸿璐-10610.webp",
     "6/105px-头像-鸿璐-10611.webp",
     "6/105px-头像-鸿璐-10612.webp",
     "6/105px-头像-鸿璐-10613.webp",
     "6/105px-头像-鸿璐-10614.webp",
-    "6/105px-头像-鸿璐-10615.webp"
+    "6/105px-头像-鸿璐-10615.webp",
+    "6/105px-头像-鸿璐-10616 (1).webp"
   ],
   "7": [
+    "7/105px-头像-希斯克利夫-10702.webp",
     "7/105px-头像-希斯克利夫-10703.webp",
+    "7/105px-头像-希斯克利夫-10704.webp",
     "7/105px-头像-希斯克利夫-10705.webp",
+    "7/105px-头像-希斯克利夫-10706.webp",
     "7/105px-头像-希斯克利夫-10707.webp",
     "7/105px-头像-希斯克利夫-10708.webp",
+    "7/105px-头像-希斯克利夫-10709.webp",
     "7/105px-头像-希斯克利夫-10710.webp",
     "7/105px-头像-希斯克利夫-10711.webp",
     "7/105px-头像-希斯克利夫-10712.webp",
@@ -85,9 +116,13 @@ const IMAGE_POOL = {
   ],
   "8": [
     "8/105px-头像-以实玛利-10802.webp",
+    "8/105px-头像-以实玛利-10803.webp",
+    "8/105px-头像-以实玛利-10804.webp",
+    "8/105px-头像-以实玛利-10805.webp",
     "8/105px-头像-以实玛利-10806.webp",
     "8/105px-头像-以实玛利-10807.webp",
     "8/105px-头像-以实玛利-10808.webp",
+    "8/105px-头像-以实玛利-10809.webp",
     "8/105px-头像-以实玛利-10810.webp",
     "8/105px-头像-以实玛利-10811.webp",
     "8/105px-头像-以实玛利-10812.webp",
@@ -97,9 +132,13 @@ const IMAGE_POOL = {
   ],
   "9": [
     "9/105px-头像-罗佳-10902.webp",
+    "9/105px-头像-罗佳-10903.webp",
+    "9/105px-头像-罗佳-10904.webp",
     "9/105px-头像-罗佳-10905.webp",
+    "9/105px-头像-罗佳-10906.webp",
     "9/105px-头像-罗佳-10907.webp",
     "9/105px-头像-罗佳-10908.webp",
+    "9/105px-头像-罗佳-10909.webp",
     "9/105px-头像-罗佳-10910.webp",
     "9/105px-头像-罗佳-10911.webp",
     "9/105px-头像-罗佳-10912.webp",
@@ -110,9 +149,14 @@ const IMAGE_POOL = {
   ],
   "11": [
     "11/105px-头像-辛克莱-11002.webp",
+    "11/105px-头像-辛克莱-11003.webp",
+    "11/105px-头像-辛克莱-11004.webp",
     "11/105px-头像-辛克莱-11005.webp",
+    "11/105px-头像-辛克莱-11006.webp",
+    "11/105px-头像-辛克莱-11007.webp",
     "11/105px-头像-辛克莱-11008.webp",
     "11/105px-头像-辛克莱-11009.webp",
+    "11/105px-头像-辛克莱-11010.webp",
     "11/105px-头像-辛克莱-11011.webp",
     "11/105px-头像-辛克莱-11012.webp",
     "11/105px-头像-辛克莱-11013.webp",
@@ -120,10 +164,14 @@ const IMAGE_POOL = {
     "11/105px-头像-辛克莱-11015.webp"
   ],
   "12": [
+    "12/105px-头像-奥提斯-11102.webp",
+    "12/105px-头像-奥提斯-11103.webp",
     "12/105px-头像-奥提斯-11104.webp",
     "12/105px-头像-奥提斯-11105.webp",
+    "12/105px-头像-奥提斯-11106.webp",
     "12/105px-头像-奥提斯-11107.webp",
     "12/105px-头像-奥提斯-11108.webp",
+    "12/105px-头像-奥提斯-11109.webp",
     "12/105px-头像-奥提斯-11110.webp",
     "12/105px-头像-奥提斯-11111.webp",
     "12/105px-头像-奥提斯-11112.webp",
@@ -132,9 +180,13 @@ const IMAGE_POOL = {
     "12/105px-头像-奥提斯-11115.webp"
   ],
   "13": [
+    "13/105px-头像-格里高尔-11202.webp",
     "13/105px-头像-格里高尔-11203.webp",
+    "13/105px-头像-格里高尔-11204.webp",
+    "13/105px-头像-格里高尔-11205.webp",
     "13/105px-头像-格里高尔-11206.webp",
     "13/105px-头像-格里高尔-11207.webp",
+    "13/105px-头像-格里高尔-11208.webp",
     "13/105px-头像-格里高尔-11209.webp",
     "13/105px-头像-格里高尔-11210.webp",
     "13/105px-头像-格里高尔-11211.webp",
@@ -147,7 +199,7 @@ const IMAGE_POOL = {
 };
 
 const TOTAL_DRAW = 40;
-const FOLDERS = Object.keys(IMAGE_POOL).sort((a, b) => Number(a) - Number(b));
+const FOLDER_ORDER = ["1", "2", "3", "4", "5", "6", "7", "8", "9", "11", "12", "13"];
 
 const gridEl = document.getElementById("grid");
 const targetEl = document.getElementById("target");
@@ -155,10 +207,58 @@ const refreshBtn = document.getElementById("refresh-btn");
 const seedDisplay = document.getElementById("seed-display");
 const seedForm = document.getElementById("seed-form");
 const seedInput = document.getElementById("seed-input");
+const folderFilterEl = document.getElementById("folder-filter");
+
+const excludedFolders = new Set();
 
 let board = [];
 let targetSrc = "";
 let currentSeed = "";
+
+function getActiveFolders() {
+  return FOLDER_ORDER.filter((folder) => !excludedFolders.has(folder));
+}
+
+function countAvailableImages(folders) {
+  return folders.reduce((sum, folder) => sum + IMAGE_POOL[folder].length, 0);
+}
+
+function renderFolderFilter() {
+  folderFilterEl.innerHTML = "";
+  FOLDER_ORDER.forEach((folder) => {
+    const btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "filter-btn";
+    btn.dataset.folder = folder;
+    btn.setAttribute("aria-label", `筛选文件夹 ${folder}`);
+    btn.setAttribute("aria-pressed", "false");
+
+    const img = document.createElement("img");
+    img.src = `icon/${folder}.webp`;
+    img.alt = "";
+    img.draggable = false;
+    btn.appendChild(img);
+
+    const num = document.createElement("span");
+    num.className = "filter-num";
+    num.textContent = folder;
+    btn.appendChild(num);
+
+    btn.addEventListener("click", () => {
+      if (excludedFolders.has(folder)) {
+        excludedFolders.delete(folder);
+        btn.classList.remove("excluded");
+        btn.setAttribute("aria-pressed", "false");
+      } else {
+        excludedFolders.add(folder);
+        btn.classList.add("excluded");
+        btn.setAttribute("aria-pressed", "true");
+      }
+    });
+
+    folderFilterEl.appendChild(btn);
+  });
+}
 
 /** 可复现的伪随机：同一 seed 产出相同序列 */
 function mulberry32(seed) {
@@ -207,34 +307,47 @@ function normalizeSeedInput(raw) {
     .replace(/[^0-9A-Z]/g, "");
 }
 
-/** 从各文件夹尽量均匀抽取 40 张（由种子决定） */
+/** 从启用文件夹尽量均匀抽取（由种子决定），已筛选文件夹不参与 */
 function drawForty(seedCode) {
+  const activeFolders = getActiveFolders();
+  if (activeFolders.length === 0) {
+    return [];
+  }
+
+  const availableCount = countAvailableImages(activeFolders);
+  const drawCount = Math.min(TOTAL_DRAW, availableCount);
+  if (drawCount === 0) {
+    return [];
+  }
+
   const rand = mulberry32(hashSeedCode(seedCode));
-  const numClasses = FOLDERS.length;
-  const base = Math.floor(TOTAL_DRAW / numClasses);
-  const remainder = TOTAL_DRAW % numClasses;
-  const extraFolders = new Set(sampleWith(FOLDERS, remainder, rand));
+  const numClasses = activeFolders.length;
+  const base = Math.floor(drawCount / numClasses);
+  const remainder = drawCount % numClasses;
+  const extraFolders = new Set(sampleWith(activeFolders, remainder, rand));
 
   const picked = [];
-  for (const folder of FOLDERS) {
+  for (const folder of activeFolders) {
     const need = base + (extraFolders.has(folder) ? 1 : 0);
     const pool = IMAGE_POOL[folder];
     const take = Math.min(need, pool.length);
-    picked.push(...sampleWith(pool, take, rand));
+    if (take > 0) {
+      picked.push(...sampleWith(pool, take, rand));
+    }
   }
 
-  if (picked.length < TOTAL_DRAW) {
+  if (picked.length < drawCount) {
     const used = new Set(picked);
     const rest = [];
-    for (const folder of FOLDERS) {
+    for (const folder of activeFolders) {
       for (const src of IMAGE_POOL[folder]) {
         if (!used.has(src)) rest.push(src);
       }
     }
-    picked.push(...sampleWith(rest, TOTAL_DRAW - picked.length, rand));
+    picked.push(...sampleWith(rest, drawCount - picked.length, rand));
   }
 
-  return shuffleWith(picked, rand).slice(0, TOTAL_DRAW);
+  return shuffleWith(picked, rand).slice(0, drawCount);
 }
 
 function renderBoard() {
@@ -284,8 +397,19 @@ function pickTargetFromPool(pool) {
 
 /** 用指定种子刷新阵列池；目标从该池内本地随机，不同步 */
 function startRound(seedCode) {
+  const activeFolders = getActiveFolders();
+  if (activeFolders.length === 0) {
+    window.alert("请至少保留一个人格未被筛选");
+    return;
+  }
+
   currentSeed = normalizeSeedInput(seedCode) || makeSeedCode();
   board = drawForty(currentSeed);
+  if (!board.length) {
+    window.alert("当前筛选条件下没有可用图片");
+    return;
+  }
+
   targetSrc = pickTargetFromPool(board);
   updateSeedDisplay();
   renderBoard();
@@ -319,5 +443,6 @@ seedDisplay.addEventListener("click", async () => {
   }
 });
 
+renderFolderFilter();
 startRound(makeSeedCode());
 
